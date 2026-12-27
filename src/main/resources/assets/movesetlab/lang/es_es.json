@@ -1,0 +1,41 @@
+{
+  "key.categories.movesetlab": "Epic Fight Moveset Lab",
+  "key.movesetlab.open_editor": "Abrir editor de movesets",
+  "key.movesetlab.quick_swap": "Cambio rápido de moveset (Quick Swap)",
+
+  "movesetlab.gui.title": "Epic Fight Moveset Lab",
+  "movesetlab.quickswap.title": "Cambio Rápido de Moveset",
+  "movesetlab.quickswap.apply": "Aplicar ahora",
+  "movesetlab.quickswap.edit": "Editar moveset",
+  "movesetlab.gui.search": "Buscar",
+  "movesetlab.gui.search_hint": "Escribe para filtrar...",
+  "movesetlab.gui.select": "Seleccionar",
+  "movesetlab.gui.cancel": "Cancelar",
+
+  "movesetlab.tab.general": "General & Collider",
+  "movesetlab.tab.combos": "Combos",
+  "movesetlab.tab.skill_motions": "Skill & Posturas",
+  "movesetlab.tab.stats": "Stats",
+  "movesetlab.tab.drafts": "Borradores",
+
+  "movesetlab.btn.apply": "Aplicar en vivo",
+  "movesetlab.btn.reset": "Restaurar arma",
+  "movesetlab.btn.save": "Guardar JSON",
+  "movesetlab.btn.export": "Exportar Datapack",
+  "movesetlab.btn.close": "Cerrar",
+
+  "movesetlab.msg.no_permission": "[MovesetLab] Necesitas permisos de operador (nivel 2) o ser dueño del mundo.",
+  "movesetlab.msg.unknown_item": "[MovesetLab] Item desconocido: %s",
+  "movesetlab.msg.applied": "[MovesetLab] Moveset aplicado en vivo a %s.",
+  "movesetlab.msg.apply_error": "[MovesetLab] Error al aplicar moveset: %s",
+  "movesetlab.msg.reset": "[MovesetLab] Restaurado el moveset original de %s.",
+  "movesetlab.msg.reset_all": "[MovesetLab] Restaurados %s moveset(s).",
+  "movesetlab.msg.exported": "[MovesetLab] Datapack exportado en: %s",
+  "movesetlab.msg.export_error": "[MovesetLab] Error al exportar: %s",
+
+  "movesetlab.cmd.list_empty": "[MovesetLab] No hay movesets en vivo activos.",
+  "movesetlab.cmd.list_header": "[MovesetLab] Movesets en vivo activos (%s):",
+  "movesetlab.cmd.drafts_empty": "[MovesetLab] No hay borradores JSON en %s",
+  "movesetlab.cmd.drafts_header": "[MovesetLab] Borradores disponibles (%s):",
+  "movesetlab.cmd.not_active": "[MovesetLab] %s no tenía un moveset en vivo activo."
+}

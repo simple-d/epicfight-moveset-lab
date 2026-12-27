@@ -1,0 +1,41 @@
+{
+  "key.categories.movesetlab": "Epic Fight Moveset Lab",
+  "key.movesetlab.open_editor": "Open Moveset Editor",
+  "key.movesetlab.quick_swap": "Quick Swap Weapon Moveset",
+
+  "movesetlab.gui.title": "Epic Fight Moveset Lab",
+  "movesetlab.quickswap.title": "Quick Swap Moveset",
+  "movesetlab.quickswap.apply": "Apply Now",
+  "movesetlab.quickswap.edit": "Edit Moveset",
+  "movesetlab.gui.search": "Search",
+  "movesetlab.gui.search_hint": "Type to filter...",
+  "movesetlab.gui.select": "Select",
+  "movesetlab.gui.cancel": "Cancel",
+
+  "movesetlab.tab.general": "General & Collider",
+  "movesetlab.tab.combos": "Combos",
+  "movesetlab.tab.skill_motions": "Skill & Motions",
+  "movesetlab.tab.stats": "Stats",
+  "movesetlab.tab.drafts": "Drafts",
+
+  "movesetlab.btn.apply": "Apply Live",
+  "movesetlab.btn.reset": "Reset Weapon",
+  "movesetlab.btn.save": "Save JSON",
+  "movesetlab.btn.export": "Export Datapack",
+  "movesetlab.btn.close": "Close",
+
+  "movesetlab.msg.no_permission": "[MovesetLab] Operator permission (level 2) or singleplayer owner required.",
+  "movesetlab.msg.unknown_item": "[MovesetLab] Unknown item: %s",
+  "movesetlab.msg.applied": "[MovesetLab] Live moveset applied to %s.",
+  "movesetlab.msg.apply_error": "[MovesetLab] Failed to apply moveset: %s",
+  "movesetlab.msg.reset": "[MovesetLab] Restored original moveset for %s.",
+  "movesetlab.msg.reset_all": "[MovesetLab] Restored %s weapon(s).",
+  "movesetlab.msg.exported": "[MovesetLab] Datapack exported to: %s",
+  "movesetlab.msg.export_error": "[MovesetLab] Export failed: %s",
+
+  "movesetlab.cmd.list_empty": "[MovesetLab] No active live movesets.",
+  "movesetlab.cmd.list_header": "[MovesetLab] Active live movesets (%s):",
+  "movesetlab.cmd.drafts_empty": "[MovesetLab] No JSON drafts in %s",
+  "movesetlab.cmd.drafts_header": "[MovesetLab] Available drafts (%s):",
+  "movesetlab.cmd.not_active": "[MovesetLab] %s had no active live moveset."
+}
